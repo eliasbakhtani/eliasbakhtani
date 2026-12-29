@@ -1,9 +1,9 @@
 ### Elias Bakhtani
 
-Hardware and infrastructure engineer in Fremont, CA. Working on multi-GPU server bring-up, 800G optical and InfiniBand fabrics, and Linux/Python diagnostic tooling.
+Hardware and GPU infrastructure engineer in Fremont, CA. Mostly bringing up multi-GPU servers, chasing PCIe and 800G optical link flakes, and writing small Python/SQLite tools so the repeat failures don't eat whole shifts.
 
-- **[gpu-preflight-gate](https://github.com/eliasbakhtani/gpu-preflight-gate)** — Pre-flight hardware check for 8-GPU nodes (`nvidia-smi`, `dmesg` Xid, `lspci -vv`, `ipmitool`, `ethtool -m`) backed by SQLite WAL.
-- **[optic-link-triage](https://github.com/eliasbakhtani/optic-link-triage)** — 400G/800G transceiver DOM, per-bank lane-skew, and KP4 RS-FEC(544,514) pre-FEC BER triage (`ethtool -m`, Arista EOS, `mlxlink`).
-- **[rack-yield-replay](https://github.com/eliasbakhtani/rack-yield-replay)** — SQLite yield analytics (FPY, retest recovery, lot/firmware outlier z-tests) and TOML rulebook regression replay for server bring-up logs.
+- [gpu-preflight-gate](https://github.com/eliasbakhtani/gpu-preflight-gate) — pre-flight check for 8-GPU nodes (`nvidia-smi`, Xid, `lspci -vv`, `ipmitool`, `ethtool -m`) that fails closed on cross-subsystem faults
+- [optic-link-triage](https://github.com/eliasbakhtani/optic-link-triage) — offline 400G/800G DOM, lane-skew, and KP4 RS-FEC BER triage for `ethtool -m`, EOS, and `mlxlink`
+- [rack-yield-replay](https://github.com/eliasbakhtani/rack-yield-replay) — SQLite bring-up FPY/outlier checks and TOML rulebook replay diffs before changing floor automation
 
 [LinkedIn](https://www.linkedin.com/in/eliasbakhtani)
